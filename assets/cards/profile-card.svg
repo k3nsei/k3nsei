@@ -61,7 +61,7 @@
           text-anchor="start"
           dominant-baseline="auto"
         >
-          6075 Contributions in 2026
+          6076 Contributions in 2026
         </text>
       </g>
 
@@ -250,7 +250,7 @@
 
         <g class="chart" transform="translate(18, 21)" color="#0576FF">
           <path
-            d="M0,110.227C9.863,95.703,19.726,81.179,29.589,79.613C39.781,77.996,49.973,77.187,60.164,77.187C70.356,77.187,80.548,88.947,90.74,88.947C99.945,88.947,109.151,85.773,118.356,85.773C128.548,85.773,138.74,93.893,148.932,93.893C158.795,93.893,168.658,87.08,178.521,87.08C188.712,87.08,198.904,87.36,209.096,87.36C218.959,87.36,228.822,35,238.685,35C248.877,35,259.068,35.467,269.26,35.467C279.452,35.467,289.644,34.997,299.836,34.533C309.699,34.085,319.562,33.942,329.425,32.76C339.616,31.538,349.808,19.269,360,7L360,112C349.808,112,339.616,112,329.425,112C319.562,112,309.699,112,299.836,112C289.644,112,279.452,112,269.26,112C259.068,112,248.877,112,238.685,112C228.822,112,218.959,112,209.096,112C198.904,112,188.712,112,178.521,112C168.658,112,158.795,112,148.932,112C138.74,112,128.548,112,118.356,112C109.151,112,99.945,112,90.74,112C80.548,112,70.356,112,60.164,112C49.973,112,39.781,112,29.589,112C19.726,112,9.863,112,0,112Z"
+            d="M0,79.613C11.104,78.4,22.209,77.187,33.313,77.187C44.418,77.187,55.522,88.947,66.627,88.947C76.657,88.947,86.687,85.773,96.716,85.773C107.821,85.773,118.925,93.893,130.03,93.893C140.776,93.893,151.522,87.08,162.269,87.08C173.373,87.08,184.478,87.36,195.582,87.36C206.328,87.36,217.075,35,227.821,35C238.925,35,250.03,35.467,261.134,35.467C272.239,35.467,283.343,34.997,294.448,34.533C305.194,34.085,315.94,33.942,326.687,32.76C337.791,31.538,348.896,19.223,360,6.907L360,112C348.896,112,337.791,112,326.687,112C315.94,112,305.194,112,294.448,112C283.343,112,272.239,112,261.134,112C250.03,112,238.925,112,227.821,112C217.075,112,206.328,112,195.582,112C184.478,112,173.373,112,162.269,112C151.522,112,140.776,112,130.03,112C118.925,112,107.821,112,96.716,112C86.687,112,76.657,112,66.627,112C55.522,112,44.418,112,33.313,112C22.209,112,11.104,112,0,112Z"
             fill="rgb(from currentColor r g b / 45%)"
             stroke="currentColor"
           />
@@ -275,37 +275,32 @@
 
             <g class="tick" transform="translate(0, 0)">
               <line class="mark" y2="6" stroke="currentColor" />
-              <text class="label" y="9" fill="currentColor">25/11</text>
+              <text class="label" y="9" fill="currentColor">25/12</text>
             </g>
 
-            <g class="tick" transform="translate(60.16438356164384, 0)">
+            <g class="tick" transform="translate(66.6268656716418, 0)">
               <line class="mark" y2="6" stroke="currentColor" />
-              <text class="label" y="9" fill="currentColor">26/01</text>
+              <text class="label" y="9" fill="currentColor">26/02</text>
             </g>
 
-            <g class="tick" transform="translate(118.35616438356163, 0)">
+            <g class="tick" transform="translate(130.02985074626866, 0)">
               <line class="mark" y2="6" stroke="currentColor" />
-              <text class="label" y="9" fill="currentColor">26/03</text>
+              <text class="label" y="9" fill="currentColor">26/04</text>
             </g>
 
-            <g class="tick" transform="translate(178.5205479452055, 0)">
+            <g class="tick" transform="translate(195.58208955223878, 0)">
               <line class="mark" y2="6" stroke="currentColor" />
-              <text class="label" y="9" fill="currentColor">26/05</text>
+              <text class="label" y="9" fill="currentColor">26/06</text>
             </g>
 
-            <g class="tick" transform="translate(238.68493150684932, 0)">
+            <g class="tick" transform="translate(261.13432835820896, 0)">
               <line class="mark" y2="6" stroke="currentColor" />
-              <text class="label" y="9" fill="currentColor">26/07</text>
+              <text class="label" y="9" fill="currentColor">26/08</text>
             </g>
 
-            <g class="tick" transform="translate(299.83561643835617, 0)">
+            <g class="tick" transform="translate(326.6865671641791, 0)">
               <line class="mark" y2="6" stroke="currentColor" />
-              <text class="label" y="9" fill="currentColor">26/09</text>
-            </g>
-
-            <g class="tick" transform="translate(360, 0)">
-              <line class="mark" y2="6" stroke="currentColor" />
-              <text class="label" y="9" fill="currentColor">26/11</text>
+              <text class="label" y="9" fill="currentColor">26/10</text>
             </g>
           </g>
 
