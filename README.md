@@ -9,11 +9,11 @@ I'm a man of many talents, like a Swiss army knife! Commitment, passion and a de
 
 <!-- START_DAILY_QUOTE_COWSAY -->
 ```
- ______________________________________________________________
-/ docker-compose up: Crossing fingers and hoping for the best. \
-|                                                              |
-\ — Container Engineer                                         /
- --------------------------------------------------------------
+ _____________________________________________________________
+/ The code works, don't touch it. — Ancient Developer Proverb \
+|                                                             |
+\ — Anonymous                                                 /
+ -------------------------------------------------------------
    \                          .       .
     \                        / `.   .' "
      \               .---.  <    > <    >  .---.
