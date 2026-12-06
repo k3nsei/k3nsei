@@ -9,11 +9,12 @@ I'm a man of many talents, like a Swiss army knife! Commitment, passion and a de
 
 <!-- START_DAILY_QUOTE_COWSAY -->
 ```
- _________________________________________________
-/ Premature optimization is the root of all evil. \
-|                                                 |
-\ — Donald Knuth                                  /
- -------------------------------------------------
+ ____________________________________________________________
+/ You don't have to be great to start, but you have to start \
+| to be great.                                               |
+|                                                            |
+\ — Zig Ziglar                                               /
+ ------------------------------------------------------------
    \                          .       .
     \                        / `.   .' "
      \               .---.  <    > <    >  .---.
