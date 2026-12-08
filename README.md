@@ -9,11 +9,11 @@ I'm a man of many talents, like a Swiss army knife! Commitment, passion and a de
 
 <!-- START_DAILY_QUOTE_COWSAY -->
 ```
- ________________________________________________________
-/ Here's Johnny! ...with another production bug at 2 AM. \
-|                                                        |
-\ — The Shining                                          /
- --------------------------------------------------------
+ ___________________________________________________
+/ Call me Ishmael. And then refactor that function. \
+|                                                   |
+\ — Moby Dick (Tech Edition)                        /
+ ---------------------------------------------------
    \                          .       .
     \                        / `.   .' "
      \               .---.  <    > <    >  .---.
