@@ -9,11 +9,12 @@ I'm a man of many talents, like a Swiss army knife! Commitment, passion and a de
 
 <!-- START_DAILY_QUOTE_COWSAY -->
 ```
- ___________________________________________________
-/ Call me Ishmael. And then refactor that function. \
-|                                                   |
-\ — Moby Dick (Tech Edition)                        /
- ---------------------------------------------------
+ ____________________________________________________________
+/ The most dangerous phrase in the language is 'We've always \
+| done it this way.'                                         |
+|                                                            |
+\ — Grace Hopper                                             /
+ ------------------------------------------------------------
    \                          .       .
     \                        / `.   .' "
      \               .---.  <    > <    >  .---.
