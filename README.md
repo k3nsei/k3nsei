@@ -9,13 +9,11 @@ I'm a man of many talents, like a Swiss army knife! Commitment, passion and a de
 
 <!-- START_DAILY_QUOTE_COWSAY -->
 ```
- ______________________________________________________________
-/ If builders built houses the way programmers write programs, \
-| the first woodpecker to come along would destroy             |
-| civilization.                                                |
-|                                                              |
-\ — Gerald Weinberg                                            /
- --------------------------------------------------------------
+ _________________________________________________________
+/ A Lannister always pays his technical debt. Eventually. \
+|                                                         |
+\ — House Lannister                                       /
+ ---------------------------------------------------------
    \                          .       .
     \                        / `.   .' "
      \               .---.  <    > <    >  .---.
