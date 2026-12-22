@@ -9,11 +9,12 @@ I'm a man of many talents, like a Swiss army knife! Commitment, passion and a de
 
 <!-- START_DAILY_QUOTE_COWSAY -->
 ```
- _______________________________________________
-/ Monday: A fresh start and a clean git status. \
-|                                               |
-\ — Optimistic Developer                        /
- -----------------------------------------------
+ ______________________________________________________________
+/ Any fool can write code that a computer can understand. Good \
+| programmers write code that humans can understand.           |
+|                                                              |
+\ — Martin Fowler                                              /
+ --------------------------------------------------------------
    \                          .       .
     \                        / `.   .' "
      \               .---.  <    > <    >  .---.
