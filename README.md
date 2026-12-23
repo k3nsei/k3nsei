@@ -9,12 +9,12 @@ I'm a man of many talents, like a Swiss army knife! Commitment, passion and a de
 
 <!-- START_DAILY_QUOTE_COWSAY -->
 ```
- ______________________________________________________________
-/ Any fool can write code that a computer can understand. Good \
-| programmers write code that humans can understand.           |
-|                                                              |
-\ — Martin Fowler                                              /
- --------------------------------------------------------------
+ ___________________________________________________________
+/ There are only 10 types of people in the world: those who \
+| understand binary and those who don't.                    |
+|                                                           |
+\ — Anonymous                                               /
+ -----------------------------------------------------------
    \                          .       .
     \                        / `.   .' "
      \               .---.  <    > <    >  .---.
