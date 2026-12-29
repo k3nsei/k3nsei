@@ -9,12 +9,11 @@ I'm a man of many talents, like a Swiss army knife! Commitment, passion and a de
 
 <!-- START_DAILY_QUOTE_COWSAY -->
 ```
- _____________________________________________________________
-/ Happy Card Playing Day! Poker face: essential for stand-ups \
-| when asked about yesterday's progress.                      |
-|                                                             |
-\ — Scrum Survivor                                            /
- -------------------------------------------------------------
+ __________________________________
+/ The best code is no code at all. \
+|                                  |
+\ — Jeff Atwood                    /
+ ----------------------------------
    \                          .       .
     \                        / `.   .' "
      \               .---.  <    > <    >  .---.
