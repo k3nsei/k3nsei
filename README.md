@@ -9,12 +9,11 @@ I'm a man of many talents, like a Swiss army knife! Commitment, passion and a de
 
 <!-- START_DAILY_QUOTE_COWSAY -->
 ```
- _________________________________________________________
-/ This year I'll finally pay off my technical debt. - Me, \
-| every year. Happy New Year's Eve!                       |
-|                                                         |
-\ — Optimistic Developer                                  /
- ---------------------------------------------------------
+ _______________________________________
+/ New year, new bugs. Same legacy code. \
+|                                       |
+\ — Every Developer                     /
+ ---------------------------------------
    \                          .       .
     \                        / `.   .' "
      \               .---.  <    > <    >  .---.
